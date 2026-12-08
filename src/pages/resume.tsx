@@ -7,7 +7,7 @@ const experiences = [
     role: "Senior UX Designer",
     company: "Empyrean Benefit Solutions",
     period: "March 2022 – Present",
-    description: "Designed and delivered features for Benefits Enrollment and Administration platforms; developed prototypes with AI tools for internal/external stakeholder presentations; partnered with Sales and Solutions on tailored product demos; led an offshore team of designers."
+    description: "Designed and delivered features for Benefits Enrollment and Administration platforms; partnered with Sales and Solutions teams to build a tool to customize and manage prospect demos; built internal tools with AI-assisted development, replacing third-party services and cutting vendor costs; led an offshore team of designers to deliver high-quality design deliverables and prototypes."
   },
   {
     role: "User Experience Analyst II",
@@ -65,7 +65,7 @@ export default function Resume() {
               <li>Design and maintain products used by enterprise clients and end users</li>
               <li>Interview stakeholders, collect contextual feedback, and conduct user research to enhance the overall experience</li>
               <li>Collaborate with Engineering, Product, and Sales teams to deliver for company vision</li>
-              <li>Advanced prototyping to validate design decisions and present future-facing roadmap features</li>
+              <li>AI-enabled prototyping to validate design decisions and roadmap features, and build new internal tools</li>
             </ul>
           </div>
         </div>
