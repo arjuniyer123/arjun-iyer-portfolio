@@ -7,7 +7,7 @@ const experiences = [
     role: "Senior UX Designer",
     company: "Empyrean Benefit Solutions",
     period: "March 2022 – Present",
-    description: "Designed and delivered features for Benefits Enrollment and Administration platforms; partnered with Sales and Solutions to create tailored product demo experiences for prospects; built internal tools with AI-assisted development, replacing third-party services and cutting vendor costs; led an offshore team of designers to deliver high-quality design deliverables and prototypes."
+    description: "Designed and delivered features for Benefits Enrollment and Administration platforms; partnered with Sales and Solutions teams to build a tool to customize and manage prospect demos; built internal tools with AI-assisted development, replacing third-party services and cutting vendor costs; led an offshore team of designers to deliver high-quality design deliverables and prototypes."
   },
   {
     role: "User Experience Analyst II",
