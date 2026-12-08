@@ -45,7 +45,7 @@ export default function Resume() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 md:gap-6 mb-10 md:mb-16 animate-in fade-in slide-in-from-bottom-4 duration-700">
           <div>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-serif mb-4">Curriculum Vitae</h1>
-            <p className="text-muted-foreground text-base md:text-lg">UX Designer with 8 years of experience</p>
+            <p className="text-muted-foreground text-base md:text-lg">UX Designer with 10 years of experience</p>
           </div>
           <a 
             href="/arjun-iyer-resume.pdf" 
